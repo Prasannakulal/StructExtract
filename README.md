@@ -19,7 +19,7 @@
 
 ```bash
 # Clone the repo (if you haven't already)
-git clone https://github.com/your-username/structextract.git
+git clone https://github.com/Prasannakulal/StructExtract.git
 cd structextract
 
 # Install dependencies
